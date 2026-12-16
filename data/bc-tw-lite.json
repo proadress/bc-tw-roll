@@ -1,6 +1,6 @@
 {
   "source": "https://gitlab.com/godfat/battle-cats-rolls/-/raw/master/build/bc-tw.yaml",
-  "source_sha256": "ea3907fff26e00235d3332aacc25f7349f60b10904173d7c4154b9462caf87b3",
+  "source_sha256": "86550c2700ae275cf7c90549b9102bca2fef98b364152441a49c1e9a548d3017",
   "lang": "tw",
   "cats": {
     "1": {
@@ -120351,6 +120351,110 @@
       "guaranteed": false,
       "step_up": false,
       "version": "150700"
+    },
+    "2026-12-18_1086": {
+      "id": "2026-12-18_1086",
+      "name": "「孤月騎士路諾斯」登場！包含多位強力限定角色的特別轉蛋登場！",
+      "gacha_id": 1086,
+      "start_on": "2026-12-18",
+      "end_on": "2026-12-25",
+      "rare": 6470,
+      "supa": 2600,
+      "uber": 900,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-18_940": {
+      "id": "2026-12-18_940",
+      "name": "來獲得可愛的聖誕節限定角色吧！",
+      "gacha_id": 940,
+      "start_on": "2026-12-18",
+      "end_on": "2026-12-28",
+      "rare": 7000,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-18_979": {
+      "id": "2026-12-18_979",
+      "name": "帶來革命的超級武器！革命軍隊鋼鐵戰團出擊！",
+      "gacha_id": 979,
+      "start_on": "2026-12-18",
+      "end_on": "2026-12-21",
+      "rare": 6970,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-21_1021": {
+      "id": "2026-12-21_1021",
+      "name": "穿越電子空間來到這裡的美少女們一同登場！",
+      "gacha_id": 1021,
+      "start_on": "2026-12-21",
+      "end_on": "2026-12-23",
+      "rare": 6970,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-23_1086": {
+      "id": "2026-12-23_1086",
+      "name": "「孤月騎士路諾斯」登場！包含多位強力限定角色的特別轉蛋登場！",
+      "gacha_id": 1086,
+      "start_on": "2026-12-23",
+      "end_on": "2026-12-25",
+      "rare": 6470,
+      "supa": 2600,
+      "uber": 900,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-23_1089": {
+      "id": "2026-12-23_1089",
+      "name": "「永恆的冒險者艾塔妮絲」登場！慶祝13.5週年的特別轉蛋！",
+      "gacha_id": 1089,
+      "start_on": "2026-12-23",
+      "end_on": "2027-01-01",
+      "rare": 7000,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-23_940": {
+      "id": "2026-12-23_940",
+      "name": "來獲得可愛的聖誕節限定角色吧！",
+      "gacha_id": 940,
+      "start_on": "2026-12-23",
+      "end_on": "2026-12-28",
+      "rare": 7000,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
+    },
+    "2026-12-25_1091": {
+      "id": "2026-12-25_1091",
+      "name": "13.5週年紀念！帶著滿滿感謝的心推出的特別精選轉蛋！",
+      "gacha_id": 1091,
+      "start_on": "2026-12-25",
+      "end_on": "2027-01-01",
+      "rare": 6970,
+      "supa": 2500,
+      "uber": 500,
+      "guaranteed": false,
+      "step_up": false,
+      "version": "160000"
     }
   }
 }
